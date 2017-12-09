@@ -10,6 +10,7 @@ _Liens temporaires au workshop actuelle_
 
 
 # Cours
- [J.C/ Unity](http://jams.center/unity)     
- [J.C/ VR](http://jams.center/vr)      
- [J.C/ PaintingJam](http://jams.center/paintingjam)     
+## Jams.Center
+ [Unity](http://jams.center/unity)     
+ [VR](http://jams.center/vr)      
+ [PaintingJam](http://jams.center/paintingjam)     
