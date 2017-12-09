@@ -1,15 +1,15 @@
 # J-1: The Challenge
+The pocket viewer VR [Info](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/ProcketViewer)
 
 
-https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/ProcketViewer
 
 # Que faisons nous aujourd'hui
 
 ## Objectif:
+- ~~Création d'une application Android pour mettre en valeur vos assets~~
 - Demandé: les trucs et astuces pour le Unity Inpsector 
 - Demandé: l'utilisation des Quaternions et rotations dans Unity
 - L'importation des Assets créé précédemment.
-- Création d'une application Android pour mettre en valeur vos assets
 - Création d'une skybox 360 de vos projets
 - Q&A et histoire de la VR
 
