@@ -7,3 +7,9 @@ _Liens temporaires au workshop actuelle_
 - [Students Info](https://goo.gl/forms/jokceCGHYPCvnsz42)     
 ### Challenges
 - [Pocket Viewer](https://github.com/JamsCenter/2017_06_15_HelloVirtualReality/wiki/ProcketViewer)
+
+
+# Cours
+ [J.C/ Unity](http://jams.center/unity)
+ [J.C/ VR](http://jams.center/vr)
+ [J.C/ PaintingJam](http://jams.center/paintingjam)
